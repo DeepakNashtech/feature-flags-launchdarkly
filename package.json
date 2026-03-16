@@ -9,7 +9,11 @@
     "dev": "node server.js",
     "test": "node test.js"
   },
-  "author": "",
+  "author": "Deepak Srivastava",
+  "repository": {
+    "type": "github",
+    "url": "https://github.com/DeepakNashtech/feature-flags-launchdarkly.git"
+  },
   "license": "ISC",
   "dependencies": {
     "@launchdarkly/node-server-sdk": "^9.10.9",

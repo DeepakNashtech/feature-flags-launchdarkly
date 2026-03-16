@@ -12,7 +12,7 @@ A production-ready feature flag system built with Node.js/Express and integrated
 
 ```bash
 # Navigate to project directory
-cd /home/ubuntu/launchdarkly-feature-flags
+cd feature-flags-launchdarkly
 
 # Install dependencies
 npm install
